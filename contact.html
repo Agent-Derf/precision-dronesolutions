@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Precision Drone Solutions</title>
+    <meta name="description" content="Get a free quote for drone-powered building cleaning services across the GTA.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="/" class="logo">
+                    <span class="logo-icon">🚁</span>
+                    <span class="logo-text">Precision Drone Solutions</span>
+                </a>
+                <nav class="nav">
+                    <a href="services.html">Services</a>
+                    <a href="process.html">Process</a>
+                    <a href="case-studies.html">Case Studies</a>
+                    <a href="service-areas.html">Areas</a>
+                    <a href="contact.html" class="btn btn-primary">Get Free Quote</a>
+                </nav>
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="hero" style="padding: 60px 0;">
+        <div class="container">
+            <h1>Get a Free Quote</h1>
+            <p class="hero-subheadline">Ready to cut your building maintenance costs? We'll get back to you within 2 hours.</p>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form-section">
+        <div class="container">
+            <form class="contact-form" action="https://formspree.io/f/placeholder" method="POST">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="John Smith">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required placeholder="john@company.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="647-555-0123">
+                </div>
+
+                <div class="form-group">
+                    <label for="company">Company/Organization</label>
+                    <input type="text" id="company" name="company" placeholder="Your Company Name">
+                </div>
+
+                <div class="form-group">
+                    <label for="property-type">Property Type *</label>
+                    <select id="property-type" name="property-type" required>
+                        <option value="">Select property type</option>
+                        <option value="commercial">Commercial Office Tower</option>
+                        <option value="condo">High-rise Condominium</option>
+                        <option value="hotel">Hotel/Hospitality</option>
+                        <option value="institutional">Institutional (School, Hospital, etc.)</option>
+                        <option value="industrial">Industrial/Warehouse</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="building-height">Approximate Building Height</label>
+                    <select id="building-height" name="building-height">
+                        <option value="">Select height range</option>
+                        <option value="5-10">5-10 stories</option>
+                        <option value="10-20">10-20 stories</option>
+                        <option value="20-30">20-30 stories</option>
+                        <option value="30+">30+ stories</option>
+                        <option value="not-sure">Not sure</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="service">Service Needed *</label>
+                    <select id="service" name="service" required>
+                        <option value="">Select service</option>
+                        <option value="window-cleaning">Window Cleaning</option>
+                        <option value="facade-washing">Facade Washing</option>
+                        <option value="solar-cleaning">Solar Panel Cleaning</option>
+                        <option value="inspection">Building Inspection</option>
+                        <option value="multiple">Multiple Services</option>
+                        <option value="not-sure">Not Sure / Need Advice</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Building Location (City) *</label>
+                    <select id="location" name="location" required>
+                        <option value="">Select city</option>
+                        <option value="toronto">Toronto</option>
+                        <option value="mississauga">Mississauga</option>
+                        <option value="brampton">Brampton</option>
+                        <option value="markham">Markham</option>
+                        <option value="vaughan">Vaughan</option>
+                        <option value="ottawa">Ottawa</option>
+                        <option value="other">Other GTA</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Tell Us About Your Building</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Number of buildings, current maintenance challenges, specific needs..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-large" style="width: 100%;">Get Free Quote</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section style="padding: 80px 0; background: var(--light);">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; text-align: center;">
+                <div>
+                    <h3 style="margin-bottom: 16px;">📞 Phone</h3>
+                    <p><a href="tel:+16475550123">647-555-0123</a></p>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-top: 8px;">Mon-Fri 8am-6pm</p>
+                </div>
+                <div>
+                    <h3 style="margin-bottom: 16px;">📧 Email</h3>
+                    <p><a href="mailto:info@precisiondronesolutions.ca">info@precisiondronesolutions.ca</a></p>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-top: 8px;">We respond within 2 hours</p>
+                </div>
+                <div>
+                    <h3 style="margin-bottom: 16px;">📍 Service Area</h3>
+                    <p>Greater Toronto Area (GTA)</p>
+                    <p style="color: var(--gray); font-size: 0.9rem; margin-top: 8px;">Also serving Ottawa</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🚁</span>
+                        <span class="logo-text">Precision Drone Solutions</span>
+                    </div>
+                    <p>Drone-powered building cleaning serving the GTA and beyond.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <a href="services.html">Services</a>
+                    <a href="services.html#window-cleaning">Window Cleaning</a>
+                    <a href="services.html#facade-washing">Facade Washing</a>
+                    <a href="services.html#solar-cleaning">Solar Cleaning</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <a href="about.html">About Us</a>
+                    <a href="process.html">Process</a>
+                    <a href="case-studies.html">Case Studies</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Areas</h4>
+                    <a href="service-areas.html">Service Areas</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Precision Drone Solutions Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            document.querySelector('.nav').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
